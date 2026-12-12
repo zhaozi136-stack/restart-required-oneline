@@ -13,7 +13,9 @@ The line:
 
 > Restart required to install updates. Your 40 unsaved tabs will close in 15 minutes — including the one you actually needed — and your computer will wake up refreshed. You will not.
 
-180 characters, one line.
+180 characters, one line. The program checks the line against
+the 1–199 character, single-line gate before writing it, and
+fails loudly instead of writing an entry that would be rejected.
 
 ## Run it
 
